@@ -1,0 +1,147 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Be My Love 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      background: #fff0f6;
+    }
+
+    h1 {
+      color: #d6336c;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    #yesBtn {
+      background: #28a745;
+      color: white;
+    }
+
+    #noBtn {
+      background: #dc3545;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="greet">Hey there!</h1>
+
+  <button id="yesBtn" class="btn">Yes 💖</button>
+  <button id="noBtn" class="btn">No 😅</button>
+
+<script>
+  // Ստանում ենք URL-ից name և sender
+  const params = new URLSearchParams(window.location.search);
+  const name = params.get('name') || "You";
+  const sender = params.get('sender') || "Someone";
+
+  document.getElementById("greet").textContent = 
+    `Hey ${name}, will you say YES to ${sender}?`;
+
+  const noBtn = document.getElementById("noBtn");
+
+  noBtn.addEventListener("mouseover", () => {
+    // Քայլում է պատահական դիրքով
+    const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+    const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+  });
+
+  // Yes կոճակ
+  document.getElementById("yesBtn").addEventListener("click", () => {
+    alert("You clicked YES! 💖");
+  });
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Be My Love 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      background: #fff0f6;
+    }
+
+    h1 {
+      color: #d6336c;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    #yesBtn {
+      background: #28a745;
+      color: white;
+    }
+
+    #noBtn {
+      background: #dc3545;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="greet">Hey there!</h1>
+
+  <button id="yesBtn" class="btn">Yes 💖</button>
+  <button id="noBtn" class="btn">No 😅</button>
+
+<script>
+  // Ստանում ենք URL-ից name և sender
+  const params = new URLSearchParams(window.location.search);
+  const name = params.get('name') || "You";
+  const sender = params.get('sender') || "Someone";
+
+  document.getElementById("greet").textContent = 
+    `Hey ${name}, will you say YES to ${sender}?`;
+
+  const noBtn = document.getElementById("noBtn");
+
+  noBtn.addEventListener("mouseover", () => {
+    // Քայլում է պատահական դիրքով
+    const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+    const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+  });
+
+  // Yes կոճակ
+  document.getElementById("yesBtn").addEventListener("click", () => {
+    alert("You clicked YES! 💖");
+  });
+</script>
+
+</body>
+</html>
